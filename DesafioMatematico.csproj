@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.Maui.Sdk">
+    <PropertyGroup>
+        <TargetFrameworks>net9.0-windows;net9.0-android</TargetFrameworks>
+        <OutputType>Exe</OutputType>
+        <UseMaui>true</UseMaui>
+        <SingleProject>true</SingleProject>
+
+        <!-- Display name -->
+        <ApplicationTitle>Desafio Matemático</ApplicationTitle>
+
+        <!-- App Identifier -->
+        <ApplicationId>com.companyname.desafiomatematico</ApplicationId>
+        <ApplicationIdGuid>12345678-1234-1234-1234-123456789012</ApplicationIdGuid>
+
+        <!-- Versions -->
+        <ApplicationDisplayVersion>1</ApplicationDisplayVersion>
+        <ApplicationVersion>1</ApplicationVersion>
+
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</SupportedOSPlatformVersion>
+        <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Implicit NuGet restore items -->
+        <ImplicitUsings Include="Microsoft.Maui" />
+        <ImplicitUsings Include="Microsoft.Maui.Controls" />
+    </ItemGroup>
+
+</Project>
